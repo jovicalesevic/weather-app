@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vremenska prognoza</h1>
+        
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Unesite naziv grada..." 
+                autocomplete="off"
+            >
+            <button id="searchBtn">Prikaži vreme</button>
+        </div>
+
+        <div id="weatherResult" class="weather-result hidden">
+            <div class="weather-card">
+                <h2 id="cityName"></h2>
+                <div class="weather-icon">
+                    <img id="weatherIcon" src="" alt="">
+                </div>
+                <p class="temperature" id="temperature"></p>
+                <p class="condition" id="condition"></p>
+            </div>
+        </div>
+
+        <div id="errorMessage" class="error-message hidden">
+            Grad nije pronađen
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
